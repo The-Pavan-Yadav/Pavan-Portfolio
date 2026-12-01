@@ -1,0 +1,44 @@
+{
+  "name": "Pavan Yadav — Developer & Innovator",
+  "short_name": "Pavan Yadav",
+  "description": "Pavan Yadav — Full-Stack Developer, Cybersecurity Student, AI Enthusiast & Hackathon Winner.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0909",
+  "theme_color": "#0A0909",
+  "icons": [
+    {
+      "src": "/assets/logo/favicon.svg?v=2026.2",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/logo/favicon-16x16.png?v=2026.2",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/logo/favicon-32x32.png?v=2026.2",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/logo/apple-touch-icon.png?v=2026.2",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/logo/icon-192.png?v=2026.2",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/logo/icon-512.png?v=2026.2",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
